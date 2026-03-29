@@ -1,0 +1,8 @@
+Label;Typ;Titel;Nachricht;Fußzeile;Kein Betrieb
+Kein Betrieb (Wetter);important;Heute kein Betrieb;Aufgrund der aktuellen Wetterbedingungen fährt heute kein Bürgerbus.;Aktuelle Informationen über Fahrtausfälle gibt es telefonisch: 05821 - 96 96 171;ja
+Kein Betrieb (Feiertag);important;Feiertag - kein Betrieb;Heute ist Feiertag. Der Bürgerbus fährt nicht.;Aktuelle Informationen über Fahrtausfälle gibt es telefonisch: 05821 - 96 96 171;ja
+Kein Betrieb (sonstige);important;Heute kein Betrieb;Der Bürgerbus fährt heute leider nicht.;Aktuelle Informationen über Fahrtausfälle gibt es telefonisch: 05821 - 96 96 171;ja
+Umleitung;notification;Geänderte Streckenführung;"Wegen Bauarbeiten kann die Haltestelle ""Lerchenberg"" nicht angefahren werden.
+Bitte weichen Sie auf die Haltestelle ""Siedlung"" aus.";;nein
+Fahrplanänderung;notification;Fahrplanänderung;Bitte beachten Sie die geänderten Abfahrtszeiten.;;nein
+Allgemeine Info;info;Information;Bitte beachten Sie die aktuellen Hinweise zum Bürgerbus.;;nein
