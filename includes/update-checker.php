@@ -2,8 +2,10 @@
 /**
  * Plugin Update Checker (PUC): Updates von GitHub Releases o. Ä.
  *
- * Aktivierung (eine Variante):
- *   define( 'BB_MITTEILUNG_GITHUB_REPO', 'https://github.com/BENUTZER/REPO/' );
+ * Standard-Repo: BB_MITTEILUNG_GITHUB_REPO_URL in der Haupt-Plugin-Datei.
+ * Optional überschreiben:
+ *   define( 'BB_MITTEILUNG_GITHUB_REPO', 'https://github.com/…/' );
+ * Leeres Repo abschalten: Filter bb_mitteilung_github_update_repo auf ''.
  * Optional privates Repo:
  *   define( 'BB_MITTEILUNG_GITHUB_TOKEN', 'ghp_…' );
  *
@@ -35,6 +37,8 @@ function bb_mitteilung_init_update_checker(): void {
     $repo = '';
     if (defined('BB_MITTEILUNG_GITHUB_REPO')) {
         $repo = (string) BB_MITTEILUNG_GITHUB_REPO;
+    } elseif (defined('BB_MITTEILUNG_GITHUB_REPO_URL')) {
+        $repo = (string) BB_MITTEILUNG_GITHUB_REPO_URL;
     }
     $repo = apply_filters('bb_mitteilung_github_update_repo', $repo);
     $repo = is_string($repo) ? trim($repo) : '';

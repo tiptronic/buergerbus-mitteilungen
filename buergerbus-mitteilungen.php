@@ -6,11 +6,16 @@
  * Author: Bürgerbus
  * Text Domain: buergerbus-mitteilungen
  * Requires at least: 5.8
- * Update URI: https://github.com/buergerbus/buergerbus-mitteilungen
+ * Update URI: https://github.com/tiptronic/buergerbus-mitteilungen
  */
 
 if (! defined('ABSPATH')) {
     exit;
+}
+
+/** GitHub-Repo für Plugin Update Checker (trailing slash). Überschreibbar mit BB_MITTEILUNG_GITHUB_REPO oder Filter bb_mitteilung_github_update_repo. */
+if (! defined('BB_MITTEILUNG_GITHUB_REPO_URL')) {
+    define('BB_MITTEILUNG_GITHUB_REPO_URL', 'https://github.com/tiptronic/buergerbus-mitteilungen/');
 }
 
 define('BB_MITTEILUNG_CPT', 'bb_mitteilung');
